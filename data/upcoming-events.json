@@ -261,15 +261,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Regionaux-Stuttgart-2027.webp"
   },
   {
-    "id": "201885",
-    "title": "Journée de Super Méga Raid Mélodelfe",
-    "category": "Événement",
-    "start": 1795860000000,
-    "end": 1795881600000,
-    "url": "https://www.margxt.fr/evenement-journee-de-super-mega-raids-melodelfe-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Super-Mega-Raids-Melodelfe.jpg"
-  },
-  {
     "id": "197355",
     "title": "Dimanche en plein air",
     "category": "Découvertes quotidiennes",
@@ -477,6 +468,15 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-GO-Mega-Ectoplasma.jpeg"
   },
   {
+    "id": "207467",
+    "title": "Voyage de Pikachu (Jakarta, Indonésie)",
+    "category": "Événement local",
+    "start": 1796828400000,
+    "end": 1798988399000,
+    "url": "https://www.margxt.fr/evenement-voyage-de-pikachu-en-indonesie-a-jakarta-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-Indonesia-Journey-Jakarta-2026.jpeg"
+  },
+  {
     "id": "207365",
     "title": "? ✨",
     "category": "Heure de Raids",
@@ -644,7 +644,7 @@
     "category": "Événement",
     "start": 1797930000000,
     "end": 1798484400000,
-    "url": "https://www.margxt.fr/events/fetes-dhiver/",
+    "url": "https://www.margxt.fr/evenement-fetes-dhiver-2026-avec-axoloto-de-paldea-et-saquedeneu-costumes-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-Go-Defaut.jpg"
   },
   {
@@ -1053,15 +1053,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
   },
   {
-    "id": "204463",
-    "title": "Championnats Internationaux Pokémon d’Europe Londres (Angleterre) 2027",
-    "category": "Pokémon Championships",
-    "start": 1802991600000,
-    "end": 1803250799000,
-    "url": "https://championships.pokemon.com/fr-fr/events/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Inernationaux-Europe-2027.webp"
-  },
-  {
     "id": "205355",
     "title": "Circuit Pokémon GO (Pokémon GO Tour) Los Angeles (USA)",
     "category": "Événement local",
@@ -1078,6 +1069,15 @@
     "end": 1803250799000,
     "url": "https://www.margxt.fr/events/circuit-pokemon-go-pokemon-go-tour-kaohsiung-taiwan/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Tour-2027.jpg"
+  },
+  {
+    "id": "204463",
+    "title": "Championnats Internationaux Pokémon d’Europe Londres (Angleterre) 2027",
+    "category": "Pokémon Championships",
+    "start": 1802991600000,
+    "end": 1803250799000,
+    "url": "https://championships.pokemon.com/fr-fr/events/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Inernationaux-Europe-2027.webp"
   },
   {
     "id": "207413",
@@ -1103,8 +1103,8 @@
     "category": "Événement",
     "start": 1803718800000,
     "end": 1803837540000,
-    "url": "https://www.margxt.fr/events/circuit-pokemon-go-pokemon-go-tour-global/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Tour-2027.jpg"
+    "url": "https://www.margxt.fr/guide-complet-du-pokemon-go-tour-alola-circuit-pokemon-go-2027/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Vemini-Shiny.png"
   },
   {
     "id": "204465",
