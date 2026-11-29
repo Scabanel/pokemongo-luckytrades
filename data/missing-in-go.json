@@ -823,12 +823,6 @@
   ],
   "missingMega": [
     {
-      "id": 36,
-      "name": "Méga-Mélodelfe",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/36.gif",
-      "animated": true
-    },
-    {
       "id": 154,
       "name": "Méga-Méganium",
       "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/154.gif",
