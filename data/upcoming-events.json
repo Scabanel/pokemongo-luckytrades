@@ -180,15 +180,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Duolingo.jpg"
   },
   {
-    "id": "206545",
-    "title": "Psystigri ✨",
-    "category": "Combats Max",
-    "start": 1795410000000,
-    "end": 1795982400000,
-    "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
-  },
-  {
     "id": "206756",
     "title": "Passe GO Souhaits Crépusculaires",
     "category": "Passe GO",
@@ -250,24 +241,6 @@
     "end": 1796245200000,
     "url": "https://www.margxt.fr/guide-ligue-de-combat-go-sentiers-crepusculaires-saison-28-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/08/Pokemon-GO-Ligue-Sentiers-Crepusculaires.png"
-  },
-  {
-    "id": "204455",
-    "title": "Championnats Régionaux Pokémon de Stuttgart (Allemagne) 2027",
-    "category": "Pokémon Championships",
-    "start": 1795820400000,
-    "end": 1795993199000,
-    "url": "https://championships.pokemon.com/fr-fr/events/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Regionaux-Stuttgart-2027.webp"
-  },
-  {
-    "id": "197355",
-    "title": "Dimanche en plein air",
-    "category": "Découvertes quotidiennes",
-    "start": 1795906800000,
-    "end": 1795993140000,
-    "url": "https://www.margxt.fr/events/scenic-sunday/var/ri-12.l-L1",
-    "image": "https://www.margxt.fr/wp-content/uploads/2023/11/Pokemon-GO-Sur-les-Routes.png"
   },
   {
     "id": "206546",
@@ -421,6 +394,15 @@
     "end": 1796486400000,
     "url": "https://www.margxt.fr/journee-de-combats-max-lezargus-gigamax-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Lezargus-Gigamax.jpg"
+  },
+  {
+    "id": "197355",
+    "title": "Dimanche en plein air",
+    "category": "Découvertes quotidiennes",
+    "start": 1796511600000,
+    "end": 1796597940000,
+    "url": "https://www.margxt.fr/events/scenic-sunday/var/ri-13.l-L1",
+    "image": "https://www.margxt.fr/wp-content/uploads/2023/11/Pokemon-GO-Sur-les-Routes.png"
   },
   {
     "id": "207359",
