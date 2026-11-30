@@ -133299,11 +133299,11 @@
       "customSpriteUrl": null,
       "backgroundUrl": null,
       "priority": null,
-      "quantity": 1,
+      "quantity": 2,
       "tags": null,
       "completed": false,
       "createdAt": "2026-11-28T16:40:04.819Z",
-      "updatedAt": "2026-11-28T16:40:04.819Z",
+      "updatedAt": "2026-11-29T14:07:49.046Z",
       "trainer": {
         "id": "73fce635-2c74-48ff-bc14-3f56c77d8357",
         "name": "Shrfjtsgi",
