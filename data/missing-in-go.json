@@ -25,12 +25,6 @@
       "animated": true
     },
     {
-      "id": 771,
-      "name": "Concombaffe",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/771.gif",
-      "animated": true
-    },
-    {
       "id": 772,
       "name": "Type:0",
       "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/772.gif",
@@ -4824,6 +4818,12 @@
       "id": 770,
       "name": "Trépassable (Dynamax)",
       "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/770.gif",
+      "animated": true
+    },
+    {
+      "id": 771,
+      "name": "Concombaffe (Dynamax)",
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/771.gif",
       "animated": true
     },
     {
