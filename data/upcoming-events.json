@@ -54,15 +54,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/08/Pokemon-GO-Festival-J-League.jpg"
   },
   {
-    "id": "203975",
-    "title": "Saison Sentiers Crépusculaires",
-    "category": "Ligue de Combat GO",
-    "start": 1788854400000,
-    "end": 1796115600000,
-    "url": "https://www.margxt.fr/saison-twilight-trails-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/08/Pokemon-GO-Sentiers-Crepusculaires.jpg"
-  },
-  {
     "id": "203872",
     "title": "Saison 28 de la Ligue de Combat GO",
     "category": "Ligue de Combat GO",
@@ -153,24 +144,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/10/Pokemon-GO-Lab-Une-grande-aventure.jpg"
   },
   {
-    "id": "206625",
-    "title": "Passe GO Novembre",
-    "category": "Passe GO",
-    "start": 1793696400000,
-    "end": 1796115600000,
-    "url": "https://www.margxt.fr/guide-du-passe-go-novembre-2026-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/10/Pokemon-GO-Passe-GO-Novembre-2026.jpg"
-  },
-  {
-    "id": "206537",
-    "title": "Boréas Avatar ✨",
-    "category": "Raids Obscurs",
-    "start": 1794805200000,
-    "end": 1796158800000,
-    "url": "https://www.margxt.fr/events/boreas-avatar-%e2%9c%a8-2/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2025/09/Pokemon-GO-Fantasmagorie-Psy-Offensive.jpg"
-  },
-  {
     "id": "207264",
     "title": "Étude ponctuelle Duolingo",
     "category": "Passe GO",
@@ -178,42 +151,6 @@
     "end": 1797893940000,
     "url": "https://www.margxt.fr/recuperer-letude-ponctuelle-se-lancer-sur-duolingo-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Duolingo.jpg"
-  },
-  {
-    "id": "206567",
-    "title": "Deoxys Forme Normale ✨",
-    "category": "Raids",
-    "start": 1795582800000,
-    "end": 1796158800000,
-    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-deoxys-forme-normale-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-GO-Deoxys-normal.jpeg"
-  },
-  {
-    "id": "206566",
-    "title": "Deoxys Forme Défense ✨",
-    "category": "Raids",
-    "start": 1795582800000,
-    "end": 1796158800000,
-    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-deoxys-defense-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-GO-Deoxys-Defense.jpg"
-  },
-  {
-    "id": "206565",
-    "title": "Deoxys Forme Attaque ✨",
-    "category": "Raids",
-    "start": 1795582800000,
-    "end": 1796158800000,
-    "url": "https://www.margxt.fr/les-meilleurs-pokemon-pour-battre-en-raids-deoxys-forme-attaque-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2022/06/Pokemon-GO-Journee-Raids-Deoxys.jpeg"
-  },
-  {
-    "id": "206564",
-    "title": "Deoxys Forme Vitesse ✨",
-    "category": "Raids",
-    "start": 1795582800000,
-    "end": 1796158800000,
-    "url": "https://www.margxt.fr/les-meilleurs-pokemon-pour-battre-en-raids-deoxys-vitesse-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2022/06/Pokemon-GO-Journee-Raids-Deoxys.jpeg"
   },
   {
     "id": "205959",
@@ -234,22 +171,13 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
   },
   {
-    "id": "207280",
-    "title": "Paradis Tropical",
-    "category": "Événement",
+    "id": "207423",
+    "title": "Saison Destinations de rêve",
+    "category": "Ligue de Combat GO",
     "start": 1796115600000,
-    "end": 1796670000000,
-    "url": "https://www.margxt.fr/evenement-paradis-tropical-avec-notali-et-mentali-costumes-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Paradis-Tropical.jpg"
-  },
-  {
-    "id": "207295",
-    "title": "Passe GO Paradis Tropical",
-    "category": "Passe GO",
-    "start": 1796115600000,
-    "end": 1796670000000,
-    "url": "https://www.margxt.fr/guide-du-passe-go-paradis-tropical-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Passe-GO-Paradis-Tropical.jpg"
+    "end": 1803891600000,
+    "url": "https://www.margxt.fr/saison-destinations-de-reve-ou-daydream-destinations-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Destinations-de-reve.jpg"
   },
   {
     "id": "207244",
@@ -261,13 +189,22 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Passe-GO-Decembre-2026.jpg"
   },
   {
-    "id": "207423",
-    "title": "Saison Destinations de rêve",
-    "category": "Ligue de Combat GO",
+    "id": "207295",
+    "title": "Passe GO Paradis Tropical",
+    "category": "Passe GO",
     "start": 1796115600000,
-    "end": 1803891600000,
-    "url": "https://www.margxt.fr/saison-destinations-de-reve-ou-daydream-destinations-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Destinations-de-reve.jpg"
+    "end": 1796670000000,
+    "url": "https://www.margxt.fr/guide-du-passe-go-paradis-tropical-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Passe-GO-Paradis-Tropical.jpg"
+  },
+  {
+    "id": "207280",
+    "title": "Paradis Tropical",
+    "category": "Événement",
+    "start": 1796115600000,
+    "end": 1796670000000,
+    "url": "https://www.margxt.fr/evenement-paradis-tropical-avec-notali-et-mentali-costumes-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Paradis-Tropical.jpg"
   },
   {
     "id": "207377",
@@ -429,7 +366,7 @@
     "start": 1796828400000,
     "end": 1798988399000,
     "url": "https://www.margxt.fr/evenement-voyage-de-pikachu-en-indonesie-a-jakarta-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-Indonesia-Journey-Jakarta-2026.jpeg"
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Pikachu-Indonesia-Journey-Decembre-2026.jpg"
   },
   {
     "id": "207365",
@@ -568,12 +505,12 @@
   },
   {
     "id": "206928",
-    "title": "Journée de Raids ?",
+    "title": "Journée de Raids spéciale clones",
     "category": "Événement",
-    "start": 1797685200000,
-    "end": 1797696000000,
-    "url": "https://www.margxt.fr/events/journee-de-raids/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2025/05/Pokemon-GO-Raids-Obscurs-Dynamax-Distance.jpg"
+    "start": 1797656400000,
+    "end": 1797710400000,
+    "url": "https://www.margxt.fr/evenement-journee-de-raids-speciale-clones-et-mewtwo-armure-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Clones-Raids.jpg"
   },
   {
     "id": "207361",
