@@ -54,15 +54,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/08/Pokemon-GO-Festival-J-League.jpg"
   },
   {
-    "id": "203872",
-    "title": "Saison 28 de la Ligue de Combat GO",
-    "category": "Ligue de Combat GO",
-    "start": 1788897600000,
-    "end": 1796245200000,
-    "url": "https://www.margxt.fr/guide-ligue-de-combat-go-sentiers-crepusculaires-saison-28-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/08/Pokemon-GO-Ligue-Sentiers-Crepusculaires.png"
-  },
-  {
     "id": "205479",
     "title": "Chasse aux tampons PokéXciting 2026 (Manille, Philippines)",
     "category": "Événement local",
@@ -153,15 +144,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Duolingo.jpg"
   },
   {
-    "id": "205959",
-    "title": "Ligue Master + Coupe Attrape Méga : Édition Ligue Super",
-    "category": "Ligue de Combat GO",
-    "start": 1795640400000,
-    "end": 1796245200000,
-    "url": "https://www.margxt.fr/guide-ligue-de-combat-go-sentiers-crepusculaires-saison-28-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/08/Pokemon-GO-Ligue-Sentiers-Crepusculaires.png"
-  },
-  {
     "id": "206546",
     "title": "Hexagel ✨",
     "category": "Combats Max",
@@ -169,6 +151,15 @@
     "end": 1796587200000,
     "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
+  },
+  {
+    "id": "207881",
+    "title": "Ouverture de Pokémon Center BANGKOK (Thaïlande)",
+    "category": "Événement local",
+    "start": 1796050800000,
+    "end": 1796914799000,
+    "url": "https://www.margxt.fr/evenement-ouverture-de-pokemon-center-bangkok-en-thailande-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-Center-Bangkok.jpg"
   },
   {
     "id": "207423",
@@ -207,13 +198,13 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Paradis-Tropical.jpg"
   },
   {
-    "id": "207377",
-    "title": "Regidrago ✨",
-    "category": "Raids",
+    "id": "207363",
+    "title": "Dialga ✨",
+    "category": "Raids Obscurs",
     "start": 1796187600000,
-    "end": 1796763600000,
-    "url": "https://www.margxt.fr/les-meilleurs-pokemon-pour-vaincre-en-raids-regidrago-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2023/02/Pokemon-GO-Regidrago.jpg"
+    "end": 1799182800000,
+    "url": "https://www.margxt.fr/events/dialga-%e2%9c%a8/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2025/05/Pokemon-GO-Choc-Couronne-Offensive-Dialga-Obscur.jpg"
   },
   {
     "id": "207384",
@@ -225,31 +216,13 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-GO-Mega-Flagadoss.jpeg"
   },
   {
-    "id": "207363",
-    "title": "Dialga ✨",
-    "category": "Raids Obscurs",
-    "start": 1796187600000,
-    "end": 1799182800000,
-    "url": "https://www.margxt.fr/events/dialga-%e2%9c%a8/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2025/05/Pokemon-GO-Choc-Couronne-Offensive-Dialga-Obscur.jpg"
-  },
-  {
-    "id": "207364",
+    "id": "207377",
     "title": "Regidrago ✨",
-    "category": "Heure de Raids",
-    "start": 1796230800000,
-    "end": 1796234400000,
+    "category": "Raids",
+    "start": 1796187600000,
+    "end": 1796763600000,
     "url": "https://www.margxt.fr/les-meilleurs-pokemon-pour-vaincre-en-raids-regidrago-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
-  },
-  {
-    "id": "207401",
-    "title": "Ligue Super : Méga-édition + Ligue Hyper : Méga-édition + Ligue Master : Méga-édition",
-    "category": "Ligue de Combat GO",
-    "start": 1796245200000,
-    "end": 1796850000000,
-    "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
+    "image": "https://www.margxt.fr/wp-content/uploads/2023/02/Pokemon-GO-Regidrago.jpg"
   },
   {
     "id": "206993",
@@ -257,6 +230,15 @@
     "category": "Ligue de Combat GO",
     "start": 1796245200000,
     "end": 1804107600000,
+    "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
+  },
+  {
+    "id": "207401",
+    "title": "Ligue Super : Méga-édition + Ligue Hyper : Méga-édition + Ligue Master : Méga-édition",
+    "category": "Ligue de Combat GO",
+    "start": 1796245200000,
+    "end": 1796850000000,
     "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
   },
@@ -360,6 +342,15 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-GO-Mega-Ectoplasma.jpeg"
   },
   {
+    "id": "207379",
+    "title": "Latias ✨, Latios ✨, Heatran ✨, Cobaltium ✨, Terrakium ✨, Viridium ✨, Regieleki ✨et Regidrago ✨",
+    "category": "Raids",
+    "start": 1796792400000,
+    "end": 1797454800000,
+    "url": "https://www.margxt.fr/evenement-celebration-pour-pokemon-champions-avec-plus-de-kecleon-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
+  },
+  {
     "id": "207467",
     "title": "Voyage de Pikachu (Jakarta, Indonésie)",
     "category": "Événement local",
@@ -370,11 +361,11 @@
   },
   {
     "id": "207365",
-    "title": "? ✨",
+    "title": "Latias ✨, Latios ✨, Heatran ✨, Cobaltium ✨, Terrakium ✨, Viridium ✨, Regieleki ✨et Regidrago ✨",
     "category": "Heure de Raids",
     "start": 1796835600000,
     "end": 1796839200000,
-    "url": "https://www.margxt.fr/events/%e2%9c%a8-7/",
+    "url": "https://www.margxt.fr/evenement-celebration-pour-pokemon-champions-avec-plus-de-kecleon-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
   },
   {
@@ -459,15 +450,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2020/06/Ho-oh.jpeg"
   },
   {
-    "id": "207379",
-    "title": "? ✨",
-    "category": "Raids",
-    "start": 1797397200000,
-    "end": 1797973200000,
-    "url": "https://www.margxt.fr/events/%e2%9c%a8-8/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
-  },
-  {
     "id": "207386",
     "title": "Méga-Airmure ✨",
     "category": "Méga-Raids",
@@ -537,7 +519,16 @@
     "start": 1797930000000,
     "end": 1798484400000,
     "url": "https://www.margxt.fr/evenement-fetes-dhiver-2026-avec-axoloto-de-paldea-et-saquedeneu-costumes-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-Go-Defaut.jpg"
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Fetes-Hiver.jpg"
+  },
+  {
+    "id": "207964",
+    "title": "Passe GO Fêtes d'Hiver",
+    "category": "Passe GO",
+    "start": 1797930000000,
+    "end": 1798484400000,
+    "url": "https://www.margxt.fr/guide-du-passe-go-fetes-dhiver-2026-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Passe-GO-Fetes-Hiver-2026.jpg"
   },
   {
     "id": "207380",
@@ -595,12 +586,12 @@
   },
   {
     "id": "206936",
-    "title": "Journée Éclosion ?",
+    "title": "Journée Éclosion Korillon",
     "category": "Événement",
     "start": 1798290000000,
     "end": 1798300800000,
-    "url": "https://www.margxt.fr/events/journee-eclosion/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2023/06/Pokemon-GO-Oeufs.jpeg"
+    "url": "https://www.margxt.fr/evenement-journee-eclosion-de-korillon-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Journee-eclosion-Korillon.jpg"
   },
   {
     "id": "207362",
@@ -951,7 +942,7 @@
     "start": 1802991600000,
     "end": 1803250799000,
     "url": "https://www.margxt.fr/events/circuit-pokemon-go-pokemon-go-tour-los-angeles-usa/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Tour-2027.jpg"
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Tour-Los-Angeles-2026.jpg"
   },
   {
     "id": "205357",
@@ -960,7 +951,7 @@
     "start": 1802991600000,
     "end": 1803250799000,
     "url": "https://www.margxt.fr/events/circuit-pokemon-go-pokemon-go-tour-kaohsiung-taiwan/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Tour-2027.jpg"
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Tour-Kaohsiung-Taiwan.jpg"
   },
   {
     "id": "204463",
