@@ -243,22 +243,13 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
   },
   {
-    "id": "197359",
-    "title": "Jeudi Combat GO",
-    "category": "Découvertes quotidiennes",
-    "start": 1796252400000,
-    "end": 1796338740000,
-    "url": "https://www.margxt.fr/events/jeudi-combat-go/var/ri-13.l-L1",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/03/Pokemon-GO-Jeudi-Combat-GO.jpg"
-  },
-  {
-    "id": "207389",
-    "title": "Sovkipou ✨ + Bonbon x2 par transfert de Pokémon au professeur",
-    "category": "Heure vedette",
-    "start": 1796320800000,
-    "end": 1796324400000,
-    "url": "https://www.margxt.fr/heures-vedettes-du-mois-de-decembre-2026-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2020/06/Pokemon-Go-Heures-Pokemon-Vedette.jpg"
+    "id": "204457",
+    "title": "Championnats Régionaux Pokémon de Las Vegas (États-Unis) 2027",
+    "category": "Pokémon Championships",
+    "start": 1796338800000,
+    "end": 1796597999000,
+    "url": "https://championships.pokemon.com/fr-fr/events/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Regionaux-Las-Vegas-2027.webp"
   },
   {
     "id": "197357",
@@ -268,15 +259,6 @@
     "end": 1796425140000,
     "url": "https://www.margxt.fr/events/vendredi-amitie-2/var/ri-13.l-L1",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/03/Pokemon-GO-Vendredi-Amitie.jpg"
-  },
-  {
-    "id": "204457",
-    "title": "Championnats Régionaux Pokémon de Las Vegas (États-Unis) 2027",
-    "category": "Pokémon Championships",
-    "start": 1796338800000,
-    "end": 1796597999000,
-    "url": "https://championships.pokemon.com/fr-fr/events/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Regionaux-Las-Vegas-2027.webp"
   },
   {
     "id": "206915",
@@ -376,6 +358,15 @@
     "end": 1797454800000,
     "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
+  },
+  {
+    "id": "197359",
+    "title": "Jeudi Combat GO",
+    "category": "Découvertes quotidiennes",
+    "start": 1796857200000,
+    "end": 1796943540000,
+    "url": "https://www.margxt.fr/events/jeudi-combat-go/var/ri-14.l-L1",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/03/Pokemon-GO-Jeudi-Combat-GO.jpg"
   },
   {
     "id": "207390",
@@ -982,12 +973,12 @@
   },
   {
     "id": "205358",
-    "title": "Circuit Pokémon GO (Pokémon GO Tour) Global",
+    "title": "Circuit Pokémon GO Alola (Pokémon GO Tour) Global",
     "category": "Événement",
     "start": 1803718800000,
     "end": 1803837540000,
     "url": "https://www.margxt.fr/guide-complet-du-pokemon-go-tour-alola-circuit-pokemon-go-2027/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Vemini-Shiny.png"
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Tour-Global-2027.jpg"
   },
   {
     "id": "204465",
