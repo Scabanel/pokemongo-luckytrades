@@ -252,15 +252,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Regionaux-Las-Vegas-2027.webp"
   },
   {
-    "id": "197357",
-    "title": "Vendredi amitié",
-    "category": "Découvertes quotidiennes",
-    "start": 1796338800000,
-    "end": 1796425140000,
-    "url": "https://www.margxt.fr/events/vendredi-amitie-2/var/ri-13.l-L1",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/03/Pokemon-GO-Vendredi-Amitie.jpg"
-  },
-  {
     "id": "206915",
     "title": "Journée Combat Dynamax Lézargus Gigamax",
     "category": "Événement",
@@ -376,6 +367,15 @@
     "end": 1796929200000,
     "url": "https://www.margxt.fr/heures-vedettes-du-mois-de-decembre-2026-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2020/06/Pokemon-Go-Heures-Pokemon-Vedette.jpg"
+  },
+  {
+    "id": "197357",
+    "title": "Vendredi amitié",
+    "category": "Découvertes quotidiennes",
+    "start": 1796943600000,
+    "end": 1797029940000,
+    "url": "https://www.margxt.fr/events/vendredi-amitie-2/var/ri-14.l-L1",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/03/Pokemon-GO-Vendredi-Amitie.jpg"
   },
   {
     "id": "204674",
