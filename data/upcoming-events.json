@@ -252,15 +252,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Regionaux-Las-Vegas-2027.webp"
   },
   {
-    "id": "206915",
-    "title": "Journée Combat Dynamax Lézargus Gigamax",
-    "category": "Événement",
-    "start": 1796475600000,
-    "end": 1796486400000,
-    "url": "https://www.margxt.fr/journee-de-combats-max-lezargus-gigamax-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Lezargus-Gigamax.jpg"
-  },
-  {
     "id": "197355",
     "title": "Dimanche en plein air",
     "category": "Découvertes quotidiennes",
@@ -268,6 +259,15 @@
     "end": 1796597940000,
     "url": "https://www.margxt.fr/events/scenic-sunday/var/ri-13.l-L1",
     "image": "https://www.margxt.fr/wp-content/uploads/2023/11/Pokemon-GO-Sur-les-Routes.png"
+  },
+  {
+    "id": "208001",
+    "title": "Summer Splash (Argentine, Australie, Brésil, Nouvelle-Zélande, Chili, Bolivie, Paraguay, Pérou et Uruguay)",
+    "category": "Événement local",
+    "start": 1796569200000,
+    "end": 1801407599000,
+    "url": "https://www.margxt.fr/events/summer-splash-argentine-australie-bresil-nouvelle-zelande-chili-bolivie-paraguay-perou-et-uruguay/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Summer-Splash.jpg"
   },
   {
     "id": "207359",
@@ -312,7 +312,7 @@
     "start": 1796792400000,
     "end": 1797368400000,
     "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-mega-ectoplasma-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-GO-Mega-Ectoplasma.jpeg"
+    "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-GO-Mega-Ectoplasma-1.jpg"
   },
   {
     "id": "207379",
@@ -582,7 +582,7 @@
     "start": 1798290000000,
     "end": 1798300800000,
     "url": "https://www.margxt.fr/evenement-journee-eclosion-de-korillon-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Journee-eclosion-Korillon.jpg"
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Journee-eclosion-Korillon.jpg"
   },
   {
     "id": "207362",
