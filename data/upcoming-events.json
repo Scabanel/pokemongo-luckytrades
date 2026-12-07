@@ -90,15 +90,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Pokexciting-Malaisie-2026-Chasse-Tampons.jpg"
   },
   {
-    "id": "196692",
-    "title": "Événement de l'Observatoire Pokémon (Toyohashi, Japon)",
-    "category": "Événement local",
-    "start": 1789916400000,
-    "end": 1796569199000,
-    "url": "https://www.margxt.fr/evenement-de-lobservatoire-pokemon-a-toyohashi-au-japon-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2025/10/Pokemon-GO-Observatoire-Astronomique-Sagamihara.jpg"
-  },
-  {
     "id": "205426",
     "title": "Les objets d’avatar de la collection adidas | Pokémon",
     "category": "Événement local",
@@ -142,15 +133,6 @@
     "end": 1797893940000,
     "url": "https://www.margxt.fr/recuperer-letude-ponctuelle-se-lancer-sur-duolingo-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Duolingo.jpg"
-  },
-  {
-    "id": "206546",
-    "title": "Hexagel ✨",
-    "category": "Combats Max",
-    "start": 1796014800000,
-    "end": 1796587200000,
-    "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
   },
   {
     "id": "207881",
@@ -241,24 +223,6 @@
     "end": 1796850000000,
     "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
-  },
-  {
-    "id": "204457",
-    "title": "Championnats Régionaux Pokémon de Las Vegas (États-Unis) 2027",
-    "category": "Pokémon Championships",
-    "start": 1796338800000,
-    "end": 1796597999000,
-    "url": "https://championships.pokemon.com/fr-fr/events/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Regionaux-Las-Vegas-2027.webp"
-  },
-  {
-    "id": "197355",
-    "title": "Dimanche en plein air",
-    "category": "Découvertes quotidiennes",
-    "start": 1796511600000,
-    "end": 1796597940000,
-    "url": "https://www.margxt.fr/events/scenic-sunday/var/ri-13.l-L1",
-    "image": "https://www.margxt.fr/wp-content/uploads/2023/11/Pokemon-GO-Sur-les-Routes.png"
   },
   {
     "id": "208001",
@@ -403,6 +367,15 @@
     "end": 1797105600000,
     "url": "https://www.margxt.fr/guide-du-community-day-global-de-decembre-2026-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Community-Day-Global-2026.jpg"
+  },
+  {
+    "id": "197355",
+    "title": "Dimanche en plein air",
+    "category": "Découvertes quotidiennes",
+    "start": 1797116400000,
+    "end": 1797202740000,
+    "url": "https://www.margxt.fr/events/scenic-sunday/var/ri-14.l-L1",
+    "image": "https://www.margxt.fr/wp-content/uploads/2023/11/Pokemon-GO-Sur-les-Routes.png"
   },
   {
     "id": "207360",
