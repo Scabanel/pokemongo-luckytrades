@@ -171,24 +171,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2025/05/Pokemon-GO-Choc-Couronne-Offensive-Dialga-Obscur.jpg"
   },
   {
-    "id": "207384",
-    "title": "Méga-Flagadoss ✨",
-    "category": "Méga-Raids",
-    "start": 1796187600000,
-    "end": 1796763600000,
-    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-mega-flagadoss-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-GO-Mega-Flagadoss.jpeg"
-  },
-  {
-    "id": "207377",
-    "title": "Regidrago ✨",
-    "category": "Raids",
-    "start": 1796187600000,
-    "end": 1796763600000,
-    "url": "https://www.margxt.fr/les-meilleurs-pokemon-pour-vaincre-en-raids-regidrago-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2023/02/Pokemon-GO-Regidrago.jpg"
-  },
-  {
     "id": "206993",
     "title": "Ligue Combat GO : Destinations de rêve",
     "category": "Ligue de Combat GO",
@@ -225,15 +207,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
   },
   {
-    "id": "207305",
-    "title": "Célébration pour Pokémon Champions",
-    "category": "Événement",
-    "start": 1796720400000,
-    "end": 1797274800000,
-    "url": "https://www.margxt.fr/evenement-celebration-pour-pokemon-champions-avec-plus-de-kecleon-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-Celebration-Pokemon-Champions-2026.jpg"
-  },
-  {
     "id": "207308",
     "title": "Passe GO Célébration pour Pokémon Champions",
     "category": "Passe GO",
@@ -241,6 +214,15 @@
     "end": 1797274800000,
     "url": "https://www.margxt.fr/guide-du-passe-go-celebration-pour-pokemon-champions-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/03/Pokemon-GO-Passe-GO.webp"
+  },
+  {
+    "id": "207305",
+    "title": "Célébration pour Pokémon Champions",
+    "category": "Événement",
+    "start": 1796720400000,
+    "end": 1797274800000,
+    "url": "https://www.margxt.fr/evenement-celebration-pour-pokemon-champions-avec-plus-de-kecleon-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-Celebration-Pokemon-Champions-2026.jpg"
   },
   {
     "id": "207385",
