@@ -3405,11 +3405,11 @@
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm77.cSPRING_2023_VALOR.s.icon.png"
     },
     {
-      "label": "Gofest 2021",
+      "label": "Galarian Gofest 2021",
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm77.fGALARIAN.cGOFEST_2021_NOEVOLVE.icon.png"
     },
     {
-      "label": "Gofest 2021 ✨",
+      "label": "Galarian Gofest 2021 ✨",
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm77.fGALARIAN.cGOFEST_2021_NOEVOLVE.s.icon.png"
     },
     {
@@ -6969,11 +6969,11 @@
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm263.icon.png"
     },
     {
-      "label": "Gofest 2021",
+      "label": "Galarian Gofest 2021",
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm263.fGALARIAN.cGOFEST_2021_NOEVOLVE.icon.png"
     },
     {
-      "label": "Gofest 2021 ✨",
+      "label": "Galarian Gofest 2021 ✨",
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm263.fGALARIAN.cGOFEST_2021_NOEVOLVE.s.icon.png"
     },
     {
@@ -13583,12 +13583,12 @@
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.icon.png"
     },
     {
-      "label": "Fall 2022",
-      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fSUPER.cFALL_2022.icon.png"
+      "label": "Average Fall 2022",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fAVERAGE.cFALL_2022.icon.png"
     },
     {
-      "label": "Fall 2022 ✨",
-      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fSUPER.cFALL_2022.s.icon.png"
+      "label": "Average Fall 2022 ✨",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fAVERAGE.cFALL_2022.s.icon.png"
     },
     {
       "label": "Average",
@@ -13599,6 +13599,14 @@
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fAVERAGE.s.icon.png"
     },
     {
+      "label": "Large Fall 2022",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fLARGE.cFALL_2022.icon.png"
+    },
+    {
+      "label": "Large Fall 2022 ✨",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fLARGE.cFALL_2022.s.icon.png"
+    },
+    {
       "label": "Large",
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fLARGE.icon.png"
     },
@@ -13607,12 +13615,28 @@
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fLARGE.s.icon.png"
     },
     {
+      "label": "Small Fall 2022",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fSMALL.cFALL_2022.icon.png"
+    },
+    {
+      "label": "Small Fall 2022 ✨",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fSMALL.cFALL_2022.s.icon.png"
+    },
+    {
       "label": "Small",
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fSMALL.icon.png"
     },
     {
       "label": "Small ✨",
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fSMALL.s.icon.png"
+    },
+    {
+      "label": "Super Fall 2022",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fSUPER.cFALL_2022.icon.png"
+    },
+    {
+      "label": "Super Fall 2022 ✨",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm710.fSUPER.cFALL_2022.s.icon.png"
     },
     {
       "label": "Super",
@@ -13633,12 +13657,12 @@
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.icon.png"
     },
     {
-      "label": "Fall 2022",
-      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fSUPER.cFALL_2022.icon.png"
+      "label": "Average Fall 2022",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fAVERAGE.cFALL_2022.icon.png"
     },
     {
-      "label": "Fall 2022 ✨",
-      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fSUPER.cFALL_2022.s.icon.png"
+      "label": "Average Fall 2022 ✨",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fAVERAGE.cFALL_2022.s.icon.png"
     },
     {
       "label": "Average",
@@ -13649,6 +13673,14 @@
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fAVERAGE.s.icon.png"
     },
     {
+      "label": "Large Fall 2022",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fLARGE.cFALL_2022.icon.png"
+    },
+    {
+      "label": "Large Fall 2022 ✨",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fLARGE.cFALL_2022.s.icon.png"
+    },
+    {
       "label": "Large",
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fLARGE.icon.png"
     },
@@ -13657,12 +13689,28 @@
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fLARGE.s.icon.png"
     },
     {
+      "label": "Small Fall 2022",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fSMALL.cFALL_2022.icon.png"
+    },
+    {
+      "label": "Small Fall 2022 ✨",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fSMALL.cFALL_2022.s.icon.png"
+    },
+    {
       "label": "Small",
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fSMALL.icon.png"
     },
     {
       "label": "Small ✨",
       "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fSMALL.s.icon.png"
+    },
+    {
+      "label": "Super Fall 2022",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fSUPER.cFALL_2022.icon.png"
+    },
+    {
+      "label": "Super Fall 2022 ✨",
+      "url": "https://raw.githubusercontent.com/PokeMiners/pogo_assets/master/Images/Pokemon%20-%20256x256/Addressable%20Assets/pm711.fSUPER.cFALL_2022.s.icon.png"
     },
     {
       "label": "Super",

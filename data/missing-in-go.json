@@ -1,6 +1,7 @@
 {
   "missingEntirely": [
     {
+<<<<<<< Updated upstream
       "id": 489,
       "name": "Phione",
       "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/489.gif",
@@ -25,6 +26,8 @@
       "animated": true
     },
     {
+=======
+>>>>>>> Stashed changes
       "id": 772,
       "name": "Type:0",
       "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/772.gif",
@@ -393,66 +396,49 @@
   ],
   "missingShiny": [
     {
-      "id": 494,
-      "name": "Victini",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/494.gif",
+      "id": 487,
+      "name": "Giratina",
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/487.gif",
       "animated": true
     },
     {
-      "id": 718,
-      "name": "Zygarde",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/718.gif",
+      "id": 648,
+      "name": "Meloetta",
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/648.gif",
       "animated": true
     },
     {
       "id": 720,
       "name": "Hoopa",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/720.gif",
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/720.gif",
       "animated": true
     },
     {
       "id": 721,
       "name": "Volcanion",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/721.gif",
-      "animated": true
-    },
-    {
-      "id": 764,
-      "name": "Guérilande",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/764.gif",
-      "animated": true
-    },
-    {
-      "id": 774,
-      "name": "Météno",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/774.gif",
-      "animated": true
-    },
-    {
-      "id": 778,
-      "name": "Mimiqui",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/778.gif",
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/721.gif",
       "animated": true
     },
     {
       "id": 789,
       "name": "Cosmog",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/789.gif",
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/789.gif",
       "animated": true
     },
     {
-      "id": 790,
-      "name": "Cosmovum",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/790.gif",
+      "id": 877,
+      "name": "Morpeko",
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/877.gif",
       "animated": true
     },
     {
-      "id": 802,
-      "name": "Marshadow",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/802.gif",
+      "id": 888,
+      "name": "Zacian",
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/888.gif",
       "animated": true
     },
     {
+<<<<<<< Updated upstream
       "id": 803,
       "name": "Vémini",
       "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/803.gif",
@@ -600,11 +586,17 @@
       "id": 890,
       "name": "Éthernatos",
       "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/890.gif",
+=======
+      "id": 889,
+      "name": "Zamazenta",
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/889.gif",
+>>>>>>> Stashed changes
       "animated": true
     },
     {
       "id": 891,
       "name": "Wushours",
+<<<<<<< Updated upstream
       "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/891.gif",
       "animated": true
     },
@@ -612,11 +604,15 @@
       "id": 892,
       "name": "Shifours",
       "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/892.gif",
+=======
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/891.gif",
+>>>>>>> Stashed changes
       "animated": true
     },
     {
       "id": 893,
       "name": "Zarude",
+<<<<<<< Updated upstream
       "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/893.gif",
       "animated": true
     },
@@ -744,6 +740,9 @@
       "id": 1013,
       "name": "Théffroyable",
       "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/1013.gif",
+=======
+      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/893.gif",
+>>>>>>> Stashed changes
       "animated": true
     }
   ],

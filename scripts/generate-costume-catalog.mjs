@@ -51,11 +51,20 @@ const FILENAME_RE = /^pm(\d+)((?:\.[^.]+)*)\.icon\.png$/;
 
 function humanizeCode(code) {
   if (!code) return null;
-  const stripped = code.replace(/^[cf]/, "").replace(/_NOEVOLVE$/, "");
-  return stripped
-    .split("_")
+  // Un fichier peut cumuler plusieurs codes (ex: "fSMALL.cFALL_2022" = taille
+  // Small + costume Fall 2022) : chaque code est humanisé puis on les joint.
+  return code
+    .split(".")
+    .map((part) =>
+      part
+        .replace(/^[cf]/, "")
+        .replace(/_NOEVOLVE$/, "")
+        .split("_")
+        .filter(Boolean)
+        .map((w) => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase())
+        .join(" ")
+    )
     .filter(Boolean)
-    .map((w) => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase())
     .join(" ");
 }
 
@@ -91,12 +100,17 @@ function parseFilename(name) {
   if (!m) return null;
   const dexId = Number(m[1]);
   const tokens = m[2] ? m[2].split(".").filter(Boolean) : [];
-  let g2 = false, shiny = false, code = null;
+  let g2 = false, shiny = false;
+  const codes = [];
   for (const tok of tokens) {
     if (tok === "g2") g2 = true;
     else if (tok === "s") shiny = true;
-    else code = tok;
+    else codes.push(tok);
   }
+  // Tous les codes sont conservés (forme + costume) : avant, le dernier
+  // écrasait les autres et les 4 tailles d'un costume (Pitrouille Fall 2022)
+  // se retrouvaient sous la même clé, seule la dernière survivait.
+  const code = codes.length ? codes.join(".") : null;
   return { dexId, code, g2, shiny };
 }
 
