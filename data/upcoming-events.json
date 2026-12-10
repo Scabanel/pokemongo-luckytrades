@@ -180,15 +180,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
   },
   {
-    "id": "207401",
-    "title": "Ligue Super : Méga-édition + Ligue Hyper : Méga-édition + Ligue Master : Méga-édition",
-    "category": "Ligue de Combat GO",
-    "start": 1796245200000,
-    "end": 1796850000000,
-    "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
-  },
-  {
     "id": "208001",
     "title": "Summer Splash (Argentine, Australie, Brésil, Nouvelle-Zélande, Chili, Bolivie, Paraguay, Pérou et Uruguay)",
     "category": "Événement local",
@@ -225,15 +216,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-Celebration-Pokemon-Champions-2026.jpg"
   },
   {
-    "id": "207385",
-    "title": "Méga-Ectoplasma ✨",
-    "category": "Méga-Raids",
-    "start": 1796792400000,
-    "end": 1797368400000,
-    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-mega-ectoplasma-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-GO-Mega-Ectoplasma-1.jpg"
-  },
-  {
     "id": "207379",
     "title": "Latias ✨, Latios ✨, Heatran ✨, Cobaltium ✨, Terrakium ✨, Viridium ✨, Regieleki ✨et Regidrago ✨",
     "category": "Raids",
@@ -243,6 +225,15 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
   },
   {
+    "id": "207385",
+    "title": "Méga-Ectoplasma ✨",
+    "category": "Méga-Raids",
+    "start": 1796792400000,
+    "end": 1797368400000,
+    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-mega-ectoplasma-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-GO-Mega-Ectoplasma-1.jpg"
+  },
+  {
     "id": "207467",
     "title": "Voyage de Pikachu (Jakarta, Indonésie)",
     "category": "Événement local",
@@ -250,15 +241,6 @@
     "end": 1798988399000,
     "url": "https://www.margxt.fr/evenement-voyage-de-pikachu-en-indonesie-a-jakarta-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Pikachu-Indonesia-Journey-Decembre-2026.jpg"
-  },
-  {
-    "id": "207365",
-    "title": "Latias ✨, Latios ✨, Heatran ✨, Cobaltium ✨, Terrakium ✨, Viridium ✨, Regieleki ✨et Regidrago ✨",
-    "category": "Heure de Raids",
-    "start": 1796835600000,
-    "end": 1796839200000,
-    "url": "https://www.margxt.fr/evenement-celebration-pour-pokemon-champions-avec-plus-de-kecleon-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
   },
   {
     "id": "207402",
