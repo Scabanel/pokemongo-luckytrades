@@ -135,15 +135,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Duolingo.jpg"
   },
   {
-    "id": "207881",
-    "title": "Ouverture de Pokémon Center BANGKOK (Thaïlande)",
-    "category": "Événement local",
-    "start": 1796050800000,
-    "end": 1796914799000,
-    "url": "https://www.margxt.fr/evenement-ouverture-de-pokemon-center-bangkok-en-thailande-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-Center-Bangkok.jpg"
-  },
-  {
     "id": "207423",
     "title": "Saison Destinations de rêve",
     "category": "Ligue de Combat GO",
@@ -252,24 +243,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
   },
   {
-    "id": "197359",
-    "title": "Jeudi Combat GO",
-    "category": "Découvertes quotidiennes",
-    "start": 1796857200000,
-    "end": 1796943540000,
-    "url": "https://www.margxt.fr/events/jeudi-combat-go/var/ri-14.l-L1",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/03/Pokemon-GO-Jeudi-Combat-GO.jpg"
-  },
-  {
-    "id": "207390",
-    "title": "Étourmi ✨ + Poussière d’étoiles x2 à la capture",
-    "category": "Heure vedette",
-    "start": 1796925600000,
-    "end": 1796929200000,
-    "url": "https://www.margxt.fr/heures-vedettes-du-mois-de-decembre-2026-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2020/06/Pokemon-Go-Heures-Pokemon-Vedette.jpg"
-  },
-  {
     "id": "197357",
     "title": "Vendredi amitié",
     "category": "Découvertes quotidiennes",
@@ -376,6 +349,15 @@
     "end": 1798059600000,
     "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
+  },
+  {
+    "id": "197359",
+    "title": "Jeudi Combat GO",
+    "category": "Découvertes quotidiennes",
+    "start": 1797462000000,
+    "end": 1797548340000,
+    "url": "https://www.margxt.fr/events/jeudi-combat-go/var/ri-15.l-L1",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/03/Pokemon-GO-Jeudi-Combat-GO.jpg"
   },
   {
     "id": "207391",
