@@ -261,15 +261,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/10/Pokemon-GO-Pluie-Meteno.jpg"
   },
   {
-    "id": "206919",
-    "title": "Community Day Global ✨",
-    "category": "Community Day",
-    "start": 1797062400000,
-    "end": 1797105600000,
-    "url": "https://www.margxt.fr/guide-du-community-day-global-de-decembre-2026-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Community-Day-Global-2026.jpg"
-  },
-  {
     "id": "197355",
     "title": "Dimanche en plein air",
     "category": "Découvertes quotidiennes",
@@ -277,6 +268,15 @@
     "end": 1797202740000,
     "url": "https://www.margxt.fr/events/scenic-sunday/var/ri-14.l-L1",
     "image": "https://www.margxt.fr/wp-content/uploads/2023/11/Pokemon-GO-Sur-les-Routes.png"
+  },
+  {
+    "id": "206919",
+    "title": "Community Day Global ✨",
+    "category": "Community Day",
+    "start": 1797148800000,
+    "end": 1797192000000,
+    "url": "https://www.margxt.fr/guide-du-community-day-global-de-decembre-2026-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Community-Day-Global-2026.jpg"
   },
   {
     "id": "207360",
