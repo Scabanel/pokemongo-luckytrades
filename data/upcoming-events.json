@@ -180,15 +180,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Summer-Splash.jpg"
   },
   {
-    "id": "207359",
-    "title": "Solochi ✨",
-    "category": "Combats Max",
-    "start": 1796619600000,
-    "end": 1797192000000,
-    "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
-  },
-  {
     "id": "207308",
     "title": "Passe GO Célébration pour Pokémon Champions",
     "category": "Passe GO",
@@ -243,15 +234,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
   },
   {
-    "id": "204674",
-    "title": "Pokémon RUN 30 (Jakarta, Indonésie)",
-    "category": "Événement local",
-    "start": 1797001200000,
-    "end": 1797173999000,
-    "url": "https://www.margxt.fr/evenement-pokemon-run-2026-philippines-taiwan-singapour-malaisie-et-indonesie-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/06/Pokemon-GO-Pokemon-RUN-30.jpg"
-  },
-  {
     "id": "206123",
     "title": "Pluie de Météno : Géminides",
     "category": "Événement",
@@ -259,24 +241,6 @@
     "end": 1797461940000,
     "url": "https://www.margxt.fr/evenement-pluies-de-meteno-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/10/Pokemon-GO-Pluie-Meteno.jpg"
-  },
-  {
-    "id": "197355",
-    "title": "Dimanche en plein air",
-    "category": "Découvertes quotidiennes",
-    "start": 1797116400000,
-    "end": 1797202740000,
-    "url": "https://www.margxt.fr/events/scenic-sunday/var/ri-14.l-L1",
-    "image": "https://www.margxt.fr/wp-content/uploads/2023/11/Pokemon-GO-Sur-les-Routes.png"
-  },
-  {
-    "id": "206919",
-    "title": "Community Day Global ✨",
-    "category": "Community Day",
-    "start": 1797148800000,
-    "end": 1797192000000,
-    "url": "https://www.margxt.fr/guide-du-community-day-global-de-decembre-2026-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Community-Day-Global-2026.jpg"
   },
   {
     "id": "207360",
@@ -376,6 +340,15 @@
     "end": 1797710400000,
     "url": "https://www.margxt.fr/evenement-journee-de-raids-speciale-clones-et-mewtwo-armure-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Clones-Raids.jpg"
+  },
+  {
+    "id": "197355",
+    "title": "Dimanche en plein air",
+    "category": "Découvertes quotidiennes",
+    "start": 1797721200000,
+    "end": 1797807540000,
+    "url": "https://www.margxt.fr/events/scenic-sunday/var/ri-15.l-L1",
+    "image": "https://www.margxt.fr/wp-content/uploads/2023/11/Pokemon-GO-Sur-les-Routes.png"
   },
   {
     "id": "207361",
