@@ -180,15 +180,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Summer-Splash.jpg"
   },
   {
-    "id": "207379",
-    "title": "Latias ✨, Latios ✨, Heatran ✨, Cobaltium ✨, Terrakium ✨, Viridium ✨, Regieleki ✨et Regidrago ✨",
-    "category": "Raids",
-    "start": 1796792400000,
-    "end": 1797454800000,
-    "url": "https://www.margxt.fr/evenement-celebration-pour-pokemon-champions-avec-plus-de-kecleon-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
-  },
-  {
     "id": "207467",
     "title": "Voyage de Pikachu (Jakarta, Indonésie)",
     "category": "Événement local",
@@ -196,24 +187,6 @@
     "end": 1798988399000,
     "url": "https://www.margxt.fr/evenement-voyage-de-pikachu-en-indonesie-a-jakarta-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Pikachu-Indonesia-Journey-Decembre-2026.jpg"
-  },
-  {
-    "id": "207402",
-    "title": "Ligue Super : Méga-édition + Coupe Montagne : Édition Ligue Super",
-    "category": "Ligue de Combat GO",
-    "start": 1796850000000,
-    "end": 1797454800000,
-    "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
-  },
-  {
-    "id": "206123",
-    "title": "Pluie de Météno : Géminides",
-    "category": "Événement",
-    "start": 1797004800000,
-    "end": 1797461940000,
-    "url": "https://www.margxt.fr/evenement-pluies-de-meteno-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/10/Pokemon-GO-Pluie-Meteno.jpg"
   },
   {
     "id": "207360",
@@ -234,15 +207,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Choisis-Ton-Parcours-Daydream-Destinations.jpg"
   },
   {
-    "id": "207378",
-    "title": "Ho-oh ✨",
-    "category": "Raids",
-    "start": 1797397200000,
-    "end": 1797973200000,
-    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-ho-oh-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2020/06/Ho-oh.jpeg"
-  },
-  {
     "id": "207386",
     "title": "Méga-Airmure ✨",
     "category": "Méga-Raids",
@@ -252,13 +216,13 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/04/Pokemon-GO-Journee-Super-Mega-Raids-Mega-Airmure.jpg"
   },
   {
-    "id": "207367",
-    "title": "Ho-Oh ✨",
-    "category": "Heure de Raids",
-    "start": 1797440400000,
-    "end": 1797444000000,
+    "id": "207378",
+    "title": "Ho-oh ✨",
+    "category": "Raids",
+    "start": 1797397200000,
+    "end": 1797973200000,
     "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-ho-oh-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
+    "image": "https://www.margxt.fr/wp-content/uploads/2020/06/Ho-oh.jpeg"
   },
   {
     "id": "207403",
