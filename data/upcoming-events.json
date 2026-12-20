@@ -234,13 +234,13 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
   },
   {
-    "id": "206928",
-    "title": "Journée de Raids spéciale clones",
-    "category": "Événement",
-    "start": 1797656400000,
-    "end": 1797710400000,
-    "url": "https://www.margxt.fr/evenement-journee-de-raids-speciale-clones-et-mewtwo-armure-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Clones-Raids.jpg"
+    "id": "208086",
+    "title": "Musée des fossiles Pokémon à Gwangju (Corée du Sud)",
+    "category": "Événement local",
+    "start": 1797519600000,
+    "end": 1813330799000,
+    "url": "https://www.margxt.fr/evenement-musee-des-fossiles-pokemon-a-gwangju-coree-du-sud-avec-pikachu-archeologue-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/05/Pokemon-GO-Musee-fossiles-Gwangju.jpg"
   },
   {
     "id": "197355",
@@ -374,8 +374,8 @@
     "category": "Événement",
     "start": 1798534800000,
     "end": 1799089200000,
-    "url": "https://www.margxt.fr/events/nouvel-an-2027/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-Go-Defaut.jpg"
+    "url": "https://www.margxt.fr/evenement-nouvel-an-2027-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Nouvel-An-2027.jpg"
   },
   {
     "id": "207381",
@@ -460,12 +460,30 @@
   },
   {
     "id": "206923",
-    "title": "?  ✨",
+    "title": "Arcko  ✨",
     "category": "Community Day Classique",
     "start": 1798894800000,
     "end": 1798905600000,
-    "url": "https://www.margxt.fr/events/%e2%9c%a8/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2021/10/Pokemon-GO-Community-Day.jpeg"
+    "url": "https://www.margxt.fr/evenement-community-day-classique-arcko-de-janvier-2027-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Community-Day-Classique-Arcko.jpg"
+  },
+  {
+    "id": "208048",
+    "title": "Marathon Hivernal",
+    "category": "Passe GO",
+    "start": 1799139600000,
+    "end": 1799694000000,
+    "url": "https://www.margxt.fr/evenement-marathon-hivernal-on-sechauffe-avec-poulpaf-shiny-et-pikachu-marathon-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Marathon-Hivernal-2027.jpg"
+  },
+  {
+    "id": "208050",
+    "title": "Passe GO Marathon Hivernal",
+    "category": "Passe GO",
+    "start": 1799139600000,
+    "end": 1799694000000,
+    "url": "https://www.margxt.fr/guide-du-passe-go-marathon-hivernal-2027-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Passe-GO-Marathon-Hivernal-2027.jpg"
   },
   {
     "id": "207406",
@@ -487,12 +505,12 @@
   },
   {
     "id": "206930",
-    "title": "Journée de Super Méga-Raids ?",
+    "title": "Journée de Super Méga-Raids Méga-Momartik",
     "category": "Événement",
     "start": 1799499600000,
     "end": 1799510400000,
-    "url": "https://www.margxt.fr/events/journee-de-super-mega-raids/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/07/Pokemon-GO-Super-Mega-Raids.webp"
+    "url": "https://www.margxt.fr/evenement-journee-de-super-mega-raids-momartik-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Journee-Super-Mega-Raids-Momartik.jpg"
   },
   {
     "id": "207316",
@@ -532,12 +550,30 @@
   },
   {
     "id": "206924",
-    "title": "?  ✨",
+    "title": "Charbambin  ✨",
     "category": "Community Day",
     "start": 1800104400000,
     "end": 1800115200000,
-    "url": "https://www.margxt.fr/events/%e2%9c%a8-2/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2021/10/Pokemon-GO-Community-Day.jpeg"
+    "url": "https://www.margxt.fr/evenement-community-day-charbambin-de-janvier-2027-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Community-Day-Charbambin.jpg"
+  },
+  {
+    "id": "208055",
+    "title": "À la pêche",
+    "category": "Passe GO",
+    "start": 1800349200000,
+    "end": 1800903600000,
+    "url": "https://www.margxt.fr/evenement-a-la-peche-avec-nigirigon-shiny-et-froussardine-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-A-la-peche.jpg"
+  },
+  {
+    "id": "208076",
+    "title": "Passe GO À la pêche",
+    "category": "Passe GO",
+    "start": 1800349200000,
+    "end": 1800903600000,
+    "url": "https://www.margxt.fr/guide-du-passe-go-a-la-peche-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Passe-GO-A-la-peche.jpg"
   },
   {
     "id": "207408",
