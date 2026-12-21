@@ -158,7 +158,7 @@
     "category": "Raids Obscurs",
     "start": 1796187600000,
     "end": 1799182800000,
-    "url": "https://www.margxt.fr/events/dialga-%e2%9c%a8/",
+    "url": "https://www.margxt.fr/dialga-obscur-les-meilleurs-pokemon-pour-le-vaincre-dans-pokemon-go-2/",
     "image": "https://www.margxt.fr/wp-content/uploads/2025/05/Pokemon-GO-Choc-Couronne-Offensive-Dialga-Obscur.jpg"
   },
   {
@@ -172,11 +172,11 @@
   },
   {
     "id": "208001",
-    "title": "Summer Splash (Argentine, Australie, Brésil, Nouvelle-Zélande, Chili, Bolivie, Paraguay, Pérou et Uruguay)",
+    "title": "Baignade Estivale (Argentine, Australie, Brésil, Nouvelle-Zélande, Chili, Bolivie, Paraguay, Pérou et Uruguay)",
     "category": "Événement local",
     "start": 1796569200000,
     "end": 1801407599000,
-    "url": "https://www.margxt.fr/events/summer-splash-argentine-australie-bresil-nouvelle-zelande-chili-bolivie-paraguay-perou-et-uruguay/",
+    "url": "https://www.margxt.fr/evenement-baignade-estivale-argentine-australie-bresil-nouvelle-zelande-chili-bolivie-paraguay-perou-et-uruguay-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Summer-Splash.jpg"
   },
   {
@@ -187,15 +187,6 @@
     "end": 1798988399000,
     "url": "https://www.margxt.fr/evenement-voyage-de-pikachu-en-indonesie-a-jakarta-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Pikachu-Indonesia-Journey-Decembre-2026.jpg"
-  },
-  {
-    "id": "207360",
-    "title": "Évoli ✨",
-    "category": "Combats Max",
-    "start": 1797224400000,
-    "end": 1797796800000,
-    "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
   },
   {
     "id": "207314",
@@ -241,15 +232,6 @@
     "end": 1813330799000,
     "url": "https://www.margxt.fr/evenement-musee-des-fossiles-pokemon-a-gwangju-coree-du-sud-avec-pikachu-archeologue-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/05/Pokemon-GO-Musee-fossiles-Gwangju.jpg"
-  },
-  {
-    "id": "197355",
-    "title": "Dimanche en plein air",
-    "category": "Découvertes quotidiennes",
-    "start": 1797721200000,
-    "end": 1797807540000,
-    "url": "https://www.margxt.fr/events/scenic-sunday/var/ri-15.l-L1",
-    "image": "https://www.margxt.fr/wp-content/uploads/2023/11/Pokemon-GO-Sur-les-Routes.png"
   },
   {
     "id": "207361",
@@ -504,6 +486,15 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/06/Pokemon-GO-Pokemon-RUN-30.jpg"
   },
   {
+    "id": "208099",
+    "title": "Colts x Pokémon GO (Indianapolis, États-Unis)",
+    "category": "Événement local",
+    "start": 1799420400000,
+    "end": 1799593199000,
+    "url": "https://www.margxt.fr/events/colts-x-pokemon-go-indianapolis-etats-unis/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Indianapolis-Janvier-2027.webp"
+  },
+  {
     "id": "206930",
     "title": "Journée de Super Méga-Raids Méga-Momartik",
     "category": "Événement",
@@ -592,6 +583,15 @@
     "end": 1800802799000,
     "url": "https://www.margxt.fr/evenement-pokemon-run-2026-philippines-taiwan-singapour-malaisie-et-indonesie-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/06/Pokemon-GO-Pokemon-RUN-30.jpg"
+  },
+  {
+    "id": "190834",
+    "title": "Pleine Lune",
+    "category": null,
+    "start": 1800644400000,
+    "end": 1800680400000,
+    "url": "https://www.margxt.fr/events/pleine-lune-12/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/12/Pokemon-GO-Pleine-Lune.jpg"
   },
   {
     "id": "197927",
@@ -756,6 +756,15 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Inernationaux-Europe-2027.webp"
   },
   {
+    "id": "190833",
+    "title": "Pleine Lune",
+    "category": null,
+    "start": 1803236400000,
+    "end": 1803272400000,
+    "url": "https://www.margxt.fr/events/pleine-lune-11/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/12/Pokemon-GO-Pleine-Lune.jpg"
+  },
+  {
     "id": "207413",
     "title": "Ligue Super : Méga-édition + Ligue Hyper : Méga-édition + Ligue Master : Méga-édition + Coupe Attrape Méga : Édition Ligue Super",
     "category": "Ligue de Combat GO",
@@ -790,6 +799,15 @@
     "end": 1804460399000,
     "url": "https://championships.pokemon.com/fr-fr/events/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Regionaux-Rio-Janeiro-2027.webp"
+  },
+  {
+    "id": "208101",
+    "title": "Pleine Lune",
+    "category": null,
+    "start": 1805742000000,
+    "end": 1805778000000,
+    "url": "https://www.margxt.fr/events/pleine-lune/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/12/Pokemon-GO-Pleine-Lune.jpg"
   },
   {
     "id": "204466",
@@ -828,6 +846,15 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Regionaux-Milwaukee-2027.webp"
   },
   {
+    "id": "208102",
+    "title": "Pleine Lune",
+    "category": null,
+    "start": 1808330400000,
+    "end": 1808366400000,
+    "url": "https://www.margxt.fr/events/pleine-lune-2/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/12/Pokemon-GO-Pleine-Lune.jpg"
+  },
+  {
     "id": "204471",
     "title": "Championnats Spéciaux Pokémon de Lima (Pérou) 2027",
     "category": "Pokémon Championships",
@@ -862,6 +889,15 @@
     "end": 1809907199000,
     "url": "https://championships.pokemon.com/fr-fr/events/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Regionaux-Prague-2027.webp"
+  },
+  {
+    "id": "208103",
+    "title": "Pleine Lune",
+    "category": null,
+    "start": 1810836000000,
+    "end": 1810872000000,
+    "url": "https://www.margxt.fr/events/pleine-lune-3/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/12/Pokemon-GO-Pleine-Lune.jpg"
   },
   {
     "id": "204474",
@@ -909,6 +945,24 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Internationaux-Amerique-Nord-2027.webp"
   },
   {
+    "id": "208104",
+    "title": "Pleine Lune",
+    "category": null,
+    "start": 1813428000000,
+    "end": 1813464000000,
+    "url": "https://www.margxt.fr/events/pleine-lune-4/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/12/Pokemon-GO-Pleine-Lune.jpg"
+  },
+  {
+    "id": "208105",
+    "title": "Pleine Lune",
+    "category": null,
+    "start": 1815933600000,
+    "end": 1815969600000,
+    "url": "https://www.margxt.fr/events/pleine-lune-5/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/12/Pokemon-GO-Pleine-Lune.jpg"
+  },
+  {
     "id": "206125",
     "title": "Pluie de Météno : Delta aquarides du Sud",
     "category": "Événement",
@@ -925,5 +979,50 @@
     "end": 1818367140000,
     "url": "https://www.margxt.fr/evenement-pluies-de-meteno-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/10/Pokemon-GO-Pluie-Meteno.jpg"
+  },
+  {
+    "id": "208106",
+    "title": "Pleine Lune",
+    "category": null,
+    "start": 1818525600000,
+    "end": 1818561600000,
+    "url": "https://www.margxt.fr/events/pleine-lune-6/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/12/Pokemon-GO-Pleine-Lune.jpg"
+  },
+  {
+    "id": "208107",
+    "title": "Pleine Lune",
+    "category": null,
+    "start": 1821117600000,
+    "end": 1821153600000,
+    "url": "https://www.margxt.fr/events/pleine-lune-7/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/12/Pokemon-GO-Pleine-Lune.jpg"
+  },
+  {
+    "id": "208108",
+    "title": "Pleine Lune",
+    "category": null,
+    "start": 1823623200000,
+    "end": 1823659200000,
+    "url": "https://www.margxt.fr/events/pleine-lune-8/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/12/Pokemon-GO-Pleine-Lune.jpg"
+  },
+  {
+    "id": "208109",
+    "title": "Pleine Lune",
+    "category": null,
+    "start": 1826218800000,
+    "end": 1826254800000,
+    "url": "https://www.margxt.fr/events/pleine-lune-9/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/12/Pokemon-GO-Pleine-Lune.jpg"
+  },
+  {
+    "id": "208110",
+    "title": "Pleine Lune",
+    "category": null,
+    "start": 1828724400000,
+    "end": 1828760400000,
+    "url": "https://www.margxt.fr/events/pleine-lune-10/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/12/Pokemon-GO-Pleine-Lune.jpg"
   }
 ]
