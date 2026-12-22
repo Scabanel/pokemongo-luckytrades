@@ -151488,11 +151488,11 @@
       "customSpriteUrl": null,
       "backgroundUrl": null,
       "priority": null,
-      "quantity": 4,
+      "quantity": 5,
       "tags": null,
       "completed": false,
       "createdAt": "2026-12-17T15:13:55.027Z",
-      "updatedAt": "2026-12-17T15:13:55.027Z",
+      "updatedAt": "2026-12-21T21:50:20.039Z",
       "trainer": {
         "id": "73fce635-2c74-48ff-bc14-3f56c77d8357",
         "name": "Shrfjtsgi",
