@@ -126,15 +126,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/10/Pokemon-GO-Lab-Une-grande-aventure.jpg"
   },
   {
-    "id": "207264",
-    "title": "Étude ponctuelle Duolingo",
-    "category": "Passe GO",
-    "start": 1794906000000,
-    "end": 1797893940000,
-    "url": "https://www.margxt.fr/recuperer-letude-ponctuelle-se-lancer-sur-duolingo-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Duolingo.jpg"
-  },
-  {
     "id": "207423",
     "title": "Saison Destinations de rêve",
     "category": "Ligue de Combat GO",
@@ -189,15 +180,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Pikachu-Indonesia-Journey-Decembre-2026.jpg"
   },
   {
-    "id": "207314",
-    "title": "Étude ponctuelle Choisis ton parcours",
-    "category": "Événement",
-    "start": 1797325200000,
-    "end": 1797879600000,
-    "url": "https://www.margxt.fr/events/etude-ponctuelle-choisis-ton-parcours/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Choisis-Ton-Parcours-Daydream-Destinations.jpg"
-  },
-  {
     "id": "207386",
     "title": "Méga-Airmure ✨",
     "category": "Méga-Raids",
@@ -239,15 +221,6 @@
     "category": "Combats Max",
     "start": 1797829200000,
     "end": 1798401600000,
-    "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
-  },
-  {
-    "id": "207357",
-    "title": "Sabelette de Alola ✨",
-    "category": "Heure de Combats Max",
-    "start": 1797872400000,
-    "end": 1797876000000,
     "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
   },
@@ -450,13 +423,22 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Community-Day-Classique-Arcko.jpg"
   },
   {
-    "id": "208048",
-    "title": "Marathon Hivernal",
-    "category": "Passe GO",
-    "start": 1799139600000,
-    "end": 1799694000000,
-    "url": "https://www.margxt.fr/evenement-marathon-hivernal-on-sechauffe-avec-poulpaf-shiny-et-pikachu-marathon-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Marathon-Hivernal-2027.jpg"
+    "id": "208141",
+    "title": "Nodulithe ✨",
+    "category": "Combats Max",
+    "start": 1799038800000,
+    "end": 1799611200000,
+    "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
+  },
+  {
+    "id": "208137",
+    "title": "Nodulithe ✨",
+    "category": "Heure de Combats Max",
+    "start": 1799082000000,
+    "end": 1799085600000,
+    "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
   },
   {
     "id": "208050",
@@ -468,6 +450,69 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Passe-GO-Marathon-Hivernal-2027.jpg"
   },
   {
+    "id": "208154",
+    "title": "Passe GO Janvier",
+    "category": "Passe GO",
+    "start": 1799139600000,
+    "end": 1801558800000,
+    "url": "https://www.margxt.fr/guide-du-passe-go-janvier-2027-avec-reshiram-et-un-bibelot-chance-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Passe-GO-Janvier-2027.jpg"
+  },
+  {
+    "id": "208048",
+    "title": "Marathon Hivernal",
+    "category": "Événement",
+    "start": 1799143200000,
+    "end": 1799697600000,
+    "url": "https://www.margxt.fr/evenement-marathon-hivernal-on-sechauffe-avec-poulpaf-shiny-et-pikachu-marathon-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Marathon-Hivernal-2027.jpg"
+  },
+  {
+    "id": "208196",
+    "title": "Méga-Latias ✨",
+    "category": "Méga-Raids",
+    "start": 1799211600000,
+    "end": 1799787600000,
+    "url": "https://www.margxt.fr/les-meilleurs-pokemon-pour-vaincre-en-raids-mega-latias-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/01/Pokemon-GO-Mega-Latios-Latias.jpg"
+  },
+  {
+    "id": "208197",
+    "title": "Méga-Latios ✨",
+    "category": "Méga-Raids",
+    "start": 1799211600000,
+    "end": 1799787600000,
+    "url": "https://www.margxt.fr/les-meilleurs-pokemon-pour-vaincre-en-raids-mega-latios-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/01/Pokemon-GO-Mega-Latios-Latias.jpg"
+  },
+  {
+    "id": "208145",
+    "title": "Palkia ✨",
+    "category": "Raids Obscurs",
+    "start": 1799211600000,
+    "end": 1801602000000,
+    "url": "https://www.margxt.fr/events/palkia-%e2%9c%a8-3/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2025/01/Pokemon-GO-Fashion-Week-Offensive.jpg"
+  },
+  {
+    "id": "208182",
+    "title": "Méga-Latias ✨",
+    "category": "Heure de Raids",
+    "start": 1799254800000,
+    "end": 1799258400000,
+    "url": "https://www.margxt.fr/les-meilleurs-pokemon-pour-vaincre-en-raids-mega-latias-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
+  },
+  {
+    "id": "208183",
+    "title": "Méga-Latios ✨",
+    "category": "Heure de Raids",
+    "start": 1799254800000,
+    "end": 1799258400000,
+    "url": "https://www.margxt.fr/les-meilleurs-pokemon-pour-vaincre-en-raids-mega-latios-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
+  },
+  {
     "id": "207406",
     "title": "Ligue Super : Méga-édition + Coupe Combat : Édition Ligue Super",
     "category": "Ligue de Combat GO",
@@ -475,6 +520,15 @@
     "end": 1799874000000,
     "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
+  },
+  {
+    "id": "208190",
+    "title": "Machoc ✨ + Bonbon x2 par transfert de Pokémon au professeur",
+    "category": "Heure vedette",
+    "start": 1799341200000,
+    "end": 1799344800000,
+    "url": "https://www.margxt.fr/heures-vedettes-du-mois-de-janvier-2027-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2020/06/Pokemon-Go-Heures-Pokemon-Vedette.jpg"
   },
   {
     "id": "204675",
@@ -504,6 +558,24 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Journee-Super-Mega-Raids-Momartik.jpg"
   },
   {
+    "id": "208142",
+    "title": "Ramoloss ✨",
+    "category": "Combats Max",
+    "start": 1799643600000,
+    "end": 1800216000000,
+    "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
+  },
+  {
+    "id": "208138",
+    "title": "Ramoloss ✨",
+    "category": "Heure de Combats Max",
+    "start": 1799686800000,
+    "end": 1799690400000,
+    "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
+  },
+  {
     "id": "207316",
     "title": "Étude ponctuelle Choisis ton parcours",
     "category": "Événement",
@@ -520,6 +592,15 @@
     "end": 1800478800000,
     "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
+  },
+  {
+    "id": "208193",
+    "title": "Balignon ✨ + Poussière d’étoiles x2 à la capture",
+    "category": "Heure vedette",
+    "start": 1799946000000,
+    "end": 1799949600000,
+    "url": "https://www.margxt.fr/heures-vedettes-du-mois-de-janvier-2027-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2020/06/Pokemon-Go-Heures-Pokemon-Vedette.jpg"
   },
   {
     "id": "204458",
@@ -549,13 +630,31 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Community-Day-Charbambin.jpg"
   },
   {
-    "id": "208055",
-    "title": "À la pêche",
-    "category": "Passe GO",
-    "start": 1800349200000,
-    "end": 1800903600000,
-    "url": "https://www.margxt.fr/evenement-a-la-peche-avec-nigirigon-shiny-et-froussardine-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-A-la-peche.jpg"
+    "id": "208155",
+    "title": "Journée Combat Dynamax Lézargus Gigamax - RATTRAPAGE",
+    "category": "Événement",
+    "start": 1800190800000,
+    "end": 1800201600000,
+    "url": "https://www.margxt.fr/journee-de-combats-max-lezargus-gigamax-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Lezargus-Gigamax.jpg"
+  },
+  {
+    "id": "208143",
+    "title": "Vorastérie ✨",
+    "category": "Combats Max",
+    "start": 1800248400000,
+    "end": 1800820800000,
+    "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
+  },
+  {
+    "id": "208139",
+    "title": "Vorastérie ✨",
+    "category": "Heure de Combats Max",
+    "start": 1800291600000,
+    "end": 1800295200000,
+    "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
   },
   {
     "id": "208076",
@@ -567,6 +666,78 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Passe-GO-A-la-peche.jpg"
   },
   {
+    "id": "208055",
+    "title": "À la pêche",
+    "category": "Événement",
+    "start": 1800352800000,
+    "end": 1800907200000,
+    "url": "https://www.margxt.fr/evenement-a-la-peche-avec-nigirigon-shiny-et-froussardine-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-A-la-peche.jpg"
+  },
+  {
+    "id": "208146",
+    "title": "Raikou ✨",
+    "category": "Raids",
+    "start": 1800421200000,
+    "end": 1800997200000,
+    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-raikou-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2021/01/Pokemon-GO-Raikou.jpeg"
+  },
+  {
+    "id": "208147",
+    "title": "Entei ✨",
+    "category": "Raids",
+    "start": 1800421200000,
+    "end": 1800997200000,
+    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-entei-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2021/01/Pokemon-GO-Entei.jpeg"
+  },
+  {
+    "id": "208148",
+    "title": "Suicune ✨",
+    "category": "Raids",
+    "start": 1800421200000,
+    "end": 1800997200000,
+    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-suicune-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2021/02/Pokemon-GO-Suicune.jpeg"
+  },
+  {
+    "id": "208198",
+    "title": "Méga-Mysdibule ✨",
+    "category": "Méga-Raids",
+    "start": 1800421200000,
+    "end": 1800997200000,
+    "url": "https://www.margxt.fr/mega-mysdibule-les-meilleurs-pokemon-pour-le-vaincre-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/10/Pokemon-GO-Journee-Raids-Mysdibule.jpg"
+  },
+  {
+    "id": "208178",
+    "title": "Raikou ✨",
+    "category": "Heure de Raids",
+    "start": 1800464400000,
+    "end": 1800468000000,
+    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-raikou-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
+  },
+  {
+    "id": "208179",
+    "title": "Entei ✨",
+    "category": "Heure de Raids",
+    "start": 1800464400000,
+    "end": 1800468000000,
+    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-entei-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
+  },
+  {
+    "id": "208180",
+    "title": "Suicune ✨",
+    "category": "Heure de Raids",
+    "start": 1800464400000,
+    "end": 1800468000000,
+    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-suicune-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
+  },
+  {
     "id": "207408",
     "title": "Ligue Master : Méga-édition + Ligue Master",
     "category": "Ligue de Combat GO",
@@ -574,6 +745,15 @@
     "end": 1801083600000,
     "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
+  },
+  {
+    "id": "208194",
+    "title": "Poissirène, Rémoraid et Écayon ✨ + XP x2 sur l’évolution",
+    "category": "Heure vedette",
+    "start": 1800550800000,
+    "end": 1800554400000,
+    "url": "https://www.margxt.fr/heures-vedettes-du-mois-de-janvier-2027-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2020/06/Pokemon-Go-Heures-Pokemon-Vedette.jpg"
   },
   {
     "id": "204676",
@@ -613,11 +793,29 @@
   },
   {
     "id": "206918",
-    "title": "Journée Combat Dynamax ?",
+    "title": "Journée Combat Dynamax Salarsen Gigamax",
     "category": "Événement",
     "start": 1800709200000,
     "end": 1800720000000,
-    "url": "https://www.margxt.fr/events/journee-combat-dynamax-2/",
+    "url": "https://www.margxt.fr/journee-de-combats-max-salarsen-gigamax-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Journee-Combat-Max-Salarsen-Gigamax.jpeg"
+  },
+  {
+    "id": "208144",
+    "title": "Kraknoix ✨",
+    "category": "Combats Max",
+    "start": 1800853200000,
+    "end": 1801425600000,
+    "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
+  },
+  {
+    "id": "208140",
+    "title": "Kraknoix ✨",
+    "category": "Heure de Combats Max",
+    "start": 1800896400000,
+    "end": 1800900000000,
+    "url": "https://www.margxt.fr/calendrier-des-pokemon-des-combats-max-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
   },
   {
@@ -630,6 +828,33 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Choisis-Ton-Parcours-Daydream-Destinations.jpg"
   },
   {
+    "id": "208149",
+    "title": "Reshiram ✨",
+    "category": "Raids",
+    "start": 1801026000000,
+    "end": 1801602000000,
+    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-reshiram-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2022/06/Pokemon-GO-Reshiram.jpeg"
+  },
+  {
+    "id": "208199",
+    "title": "Méga-Steelix ✨",
+    "category": "Méga-Raids",
+    "start": 1801026000000,
+    "end": 1801602000000,
+    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-mega-steelix-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2021/12/Pokemon-GO-Mega-Steelix.jpg"
+  },
+  {
+    "id": "208181",
+    "title": "Reshiram ✨",
+    "category": "Heure de Raids",
+    "start": 1801069200000,
+    "end": 1801072800000,
+    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-reshiram-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
+  },
+  {
     "id": "207409",
     "title": "Ligue Super : Méga-édition + Ligue Hyper : Méga-édition + Ligue Master : Méga-édition",
     "category": "Ligue de Combat GO",
@@ -637,6 +862,15 @@
     "end": 1801688400000,
     "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
+  },
+  {
+    "id": "208195",
+    "title": "Moufouette ✨ + XP x2 à la capture",
+    "category": "Heure vedette",
+    "start": 1801155600000,
+    "end": 1801159200000,
+    "url": "https://www.margxt.fr/heures-vedettes-du-mois-de-janvier-2027-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2020/06/Pokemon-Go-Heures-Pokemon-Vedette.jpg"
   },
   {
     "id": "204461",
@@ -729,6 +963,15 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
   },
   {
+    "id": "204463",
+    "title": "Championnats Internationaux Pokémon d’Europe Londres (Angleterre) 2027",
+    "category": "Pokémon Championships",
+    "start": 1802991600000,
+    "end": 1803250799000,
+    "url": "https://championships.pokemon.com/fr-fr/events/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Inernationaux-Europe-2027.webp"
+  },
+  {
     "id": "205355",
     "title": "Circuit Pokémon GO (Pokémon GO Tour) Los Angeles (USA)",
     "category": "Événement local",
@@ -745,15 +988,6 @@
     "end": 1803250799000,
     "url": "https://www.margxt.fr/events/circuit-pokemon-go-pokemon-go-tour-kaohsiung-taiwan/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Tour-Kaohsiung-Taiwan.jpg"
-  },
-  {
-    "id": "204463",
-    "title": "Championnats Internationaux Pokémon d’Europe Londres (Angleterre) 2027",
-    "category": "Pokémon Championships",
-    "start": 1802991600000,
-    "end": 1803250799000,
-    "url": "https://championships.pokemon.com/fr-fr/events/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/09/Pokemon-GO-Inernationaux-Europe-2027.webp"
   },
   {
     "id": "190833",
