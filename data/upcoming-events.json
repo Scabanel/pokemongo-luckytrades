@@ -180,24 +180,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Pikachu-Indonesia-Journey-Decembre-2026.jpg"
   },
   {
-    "id": "207386",
-    "title": "Méga-Airmure ✨",
-    "category": "Méga-Raids",
-    "start": 1797397200000,
-    "end": 1797973200000,
-    "url": "https://www.margxt.fr/mega-airmure-les-meilleurs-pokemon-pour-le-vaincre-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/04/Pokemon-GO-Journee-Super-Mega-Raids-Mega-Airmure.jpg"
-  },
-  {
-    "id": "207378",
-    "title": "Ho-oh ✨",
-    "category": "Raids",
-    "start": 1797397200000,
-    "end": 1797973200000,
-    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-ho-oh-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2020/06/Ho-oh.jpeg"
-  },
-  {
     "id": "207403",
     "title": "Ligue Hyper : Méga-édition + Coupe des Fêtes : Édition Ligue Super",
     "category": "Ligue de Combat GO",
@@ -225,15 +207,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2024/09/Pokemon-GO-Dynamax-Source-Energie-Particules-Max.jpg"
   },
   {
-    "id": "207353",
-    "title": "Fêtes d'Hiver",
-    "category": "Événement",
-    "start": 1797930000000,
-    "end": 1798484400000,
-    "url": "https://www.margxt.fr/evenement-fetes-dhiver-2026-avec-axoloto-de-paldea-et-saquedeneu-costumes-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Fetes-Hiver.jpg"
-  },
-  {
     "id": "207964",
     "title": "Passe GO Fêtes d'Hiver",
     "category": "Passe GO",
@@ -241,6 +214,15 @@
     "end": 1798484400000,
     "url": "https://www.margxt.fr/guide-du-passe-go-fetes-dhiver-2026-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Passe-GO-Fetes-Hiver-2026.jpg"
+  },
+  {
+    "id": "207353",
+    "title": "Fêtes d'Hiver",
+    "category": "Événement",
+    "start": 1797930000000,
+    "end": 1798484400000,
+    "url": "https://www.margxt.fr/evenement-fetes-dhiver-2026-avec-axoloto-de-paldea-et-saquedeneu-costumes-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Fetes-Hiver.jpg"
   },
   {
     "id": "207380",
