@@ -513,24 +513,6 @@
       "animated": true
     },
     {
-      "id": 837,
-      "name": "Charbi",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/837.gif",
-      "animated": true
-    },
-    {
-      "id": 838,
-      "name": "Wagomine",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/838.gif",
-      "animated": true
-    },
-    {
-      "id": 839,
-      "name": "Monthracite",
-      "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/839.gif",
-      "animated": true
-    },
-    {
       "id": 843,
       "name": "Dunaja",
       "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/843.gif",
