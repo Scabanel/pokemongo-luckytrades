@@ -180,15 +180,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Pikachu-Indonesia-Journey-Decembre-2026.jpg"
   },
   {
-    "id": "207403",
-    "title": "Ligue Hyper : Méga-édition + Coupe des Fêtes : Édition Ligue Super",
-    "category": "Ligue de Combat GO",
-    "start": 1797454800000,
-    "end": 1798059600000,
-    "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
-  },
-  {
     "id": "208086",
     "title": "Musée des fossiles Pokémon à Gwangju (Corée du Sud)",
     "category": "Événement local",
@@ -225,15 +216,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Fetes-Hiver.jpg"
   },
   {
-    "id": "207380",
-    "title": "Lugia ✨",
-    "category": "Raids",
-    "start": 1798002000000,
-    "end": 1798578000000,
-    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-lugia-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-GO-Lugia.jpeg"
-  },
-  {
     "id": "207387",
     "title": "Méga-Oniglali ✨",
     "category": "Méga-Raids",
@@ -243,13 +225,13 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2022/06/Mega-Oniglali.jpeg"
   },
   {
-    "id": "207368",
+    "id": "207380",
     "title": "Lugia ✨",
-    "category": "Heure de Raids",
-    "start": 1798045200000,
-    "end": 1798048800000,
+    "category": "Raids",
+    "start": 1798002000000,
+    "end": 1798578000000,
     "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-lugia-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
+    "image": "https://www.margxt.fr/wp-content/uploads/2020/10/Pokemon-GO-Lugia.jpeg"
   },
   {
     "id": "207404",
