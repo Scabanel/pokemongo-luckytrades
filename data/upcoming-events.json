@@ -189,15 +189,6 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/05/Pokemon-GO-Musee-fossiles-Gwangju.jpg"
   },
   {
-    "id": "207404",
-    "title": "Ligue Master : Méga-édition + Coupe des Fêtes : Édition Ligue Super",
-    "category": "Ligue de Combat GO",
-    "start": 1798059600000,
-    "end": 1798664400000,
-    "url": "https://www.margxt.fr/guide-ligue-de-combat-go-destinations-de-reve-saison-29-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/11/Pokemon-GO-Ligue-Combat-GO-Destination-Reve.jpg"
-  },
-  {
     "id": "207362",
     "title": "Magicarpe ✨",
     "category": "Combats Max",
@@ -216,12 +207,21 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2026/12/Pokemon-GO-Nouvel-An-2027.jpg"
   },
   {
-    "id": "207381",
-    "title": "Boréas Totémique ✨",
+    "id": "207388",
+    "title": "Méga-Hexadron ✨",
+    "category": "Méga-Raids",
+    "start": 1798606800000,
+    "end": 1799182800000,
+    "url": "https://www.margxt.fr/mega-hexadron-les-meilleurs-pokemon-pour-le-vaincre-dans-pokemon-go/",
+    "image": "https://www.margxt.fr/wp-content/uploads/2026/04/Pokemon-GO-Journee-Super-Mega-Raids-Hexadron.jpg"
+  },
+  {
+    "id": "207383",
+    "title": "Démétéros Totémique ✨",
     "category": "Raids",
     "start": 1798606800000,
     "end": 1799182800000,
-    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-boreas-forme-totemique-dans-pokemon-go/",
+    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-demeteros-forme-totemique-dans-pokemon-go/",
     "image": "https://www.margxt.fr/wp-content/uploads/2021/03/Pokemon-GO-Boreas-Totemique.jpg"
   },
   {
@@ -234,49 +234,13 @@
     "image": "https://www.margxt.fr/wp-content/uploads/2021/03/Pokemon-GO-Boreas-Totemique.jpg"
   },
   {
-    "id": "207383",
-    "title": "Démétéros Totémique ✨",
+    "id": "207381",
+    "title": "Boréas Totémique ✨",
     "category": "Raids",
     "start": 1798606800000,
     "end": 1799182800000,
-    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-demeteros-forme-totemique-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2021/03/Pokemon-GO-Boreas-Totemique.jpg"
-  },
-  {
-    "id": "207388",
-    "title": "Méga-Hexadron ✨",
-    "category": "Méga-Raids",
-    "start": 1798606800000,
-    "end": 1799182800000,
-    "url": "https://www.margxt.fr/mega-hexadron-les-meilleurs-pokemon-pour-le-vaincre-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2026/04/Pokemon-GO-Journee-Super-Mega-Raids-Hexadron.jpg"
-  },
-  {
-    "id": "207369",
-    "title": "Boréas Totémique ✨",
-    "category": "Heure de Raids",
-    "start": 1798650000000,
-    "end": 1798653600000,
     "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-boreas-forme-totemique-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
-  },
-  {
-    "id": "207370",
-    "title": "Fulguris Totémique ✨",
-    "category": "Heure de Raids",
-    "start": 1798650000000,
-    "end": 1798653600000,
-    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-fulguris-forme-totemique-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
-  },
-  {
-    "id": "207371",
-    "title": "Démétéros Totémique ✨",
-    "category": "Heure de Raids",
-    "start": 1798650000000,
-    "end": 1798653600000,
-    "url": "https://www.margxt.fr/guide-les-meilleurs-pokemon-pour-battre-en-raids-demeteros-forme-totemique-dans-pokemon-go/",
-    "image": "https://www.margxt.fr/wp-content/uploads/2022/08/Pokemon-GO-Raids-Passe.webp"
+    "image": "https://www.margxt.fr/wp-content/uploads/2021/03/Pokemon-GO-Boreas-Totemique.jpg"
   },
   {
     "id": "207405",
